@@ -1,29 +1,11 @@
 {
   "dashboard_title": "Ruthless Rebuild research board",
   "client_name": "Drew",
-  "own_handles": [
-    "ruthlessrebuild"
-  ],
+  "own_handles": ["ruthlessrebuild"],
   "groups": {
-    "Breakup": [
-      "healinggheart",
-      "thebreakupbounce",
-      "the.move.mentor",
-      "coachcolezesinger",
-      "sara.myselfment"
-    ],
-    "Dating": [
-      "stefdatingsystem",
-      "offdating",
-      "timoguercio"
-    ],
-    "Masculinity": [
-      "masculineisriot",
-      "alphxmanhood",
-      "masculinityadvice",
-      "nextstepfocus",
-      "entreprenur00"
-    ]
+    "Breakup": ["healinggheart", "thebreakupbounce", "coachcolezesiger", "sara.myselfment", "quotes.pulse", "my_lonelytears", "unsaidblue", "safespacemo"],
+    "Dating": ["stefdatingsystem", "offdating", "timoguercio"],
+    "Masculinity": ["masculineisriot", "masculinityadvice", "entreprenur00", "irondoctrines", "trainwithabeast", "astoicsdaily", "wisernotes", "masculineprint", "joshpsychology"]
   },
   "apify": {
     "actor": "apify~instagram-post-scraper",
